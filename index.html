@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information System</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Student Information System</h1>
+    <p>Manage student records.</p>
+
+    <!-- Student Form -->
+    <div class="panel">
+        <h2 id="formTitle">Add Student</h2>
+
+        <form id="studentForm">
+
+            <div class="form-grid">
+
+                <input type="text" id="id_number"
+                    placeholder="Student ID Number" required>
+
+                <input type="text" id="full_name"
+                    placeholder="Full Name" required>
+
+                <input type="email" id="email"
+                    placeholder="Email Address" required>
+
+                <input type="text" id="course"
+                    placeholder="Course" required>
+
+                <input type="text" id="section"
+                    placeholder="Section" required>
+
+            </div>
+
+            <br>
+
+            <button type="submit" id="submitButton">
+                Add Student
+            </button>
+
+            <button type="button" id="cancelButton"
+                class="cancel" style="display:none;">
+                Cancel
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <!-- Student Records -->
+    <div class="panel">
+
+        <h2>Student Records</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            class="search"
+            placeholder="Search students..."
+        >
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID Number</th>
+                        <th>Full Name</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Section</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable">
+                    <tr>
+                        <td colspan="6">Loading records...</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
