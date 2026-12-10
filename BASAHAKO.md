@@ -1,5 +1,5 @@
 # e download ni:
-https://www.python.org/
+python-3.15.2-amd64.exe
 
 # para mo run siya:
  1. e on ang xampp
